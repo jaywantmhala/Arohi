@@ -214,7 +214,7 @@ const Header = () => {
               onClick={handleLogoClick}
             >
               <h1 className="text-2xl sm:text-3xl font-semibold text-black tracking-[0.15em] font-serif">
-                GARJA
+                Arohi
               </h1>
             </div>
 
